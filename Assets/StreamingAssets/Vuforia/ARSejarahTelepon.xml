@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="TeleponPutar" size="100.000000 100.000000" />
+    <ImageTarget name="Smartphone" size="100.000000 100.000000" />
+    <ImageTarget name="Handphone" size="100.000000 100.000000" />
+    <ImageTarget name="TeleponTekan" size="100.000000 100.000000" />
+    <ImageTarget name="TeleponEngkol" size="100.000000 100.000000" />
+  </Tracking>
+</QCARConfig>

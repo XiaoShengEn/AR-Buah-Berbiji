@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="Kiwi" size="100.000000 100.000000" />
+    <ImageTarget name="Semangka" size="100.000000 100.000000" />
+    <ImageTarget name="Stroberi" size="100.000000 100.000000" />
+    <ImageTarget name="Labu" size="100.000000 100.000000" />
+    <ImageTarget name="Alpukat" size="100.000000 100.000000" />
+    <ImageTarget name="Anggur" size="100.000000 100.000000" />
+    <ImageTarget name="Ceri" size="100.000000 100.000000" />
+    <ImageTarget name="Apel" size="100.000000 100.000000" />
+  </Tracking>
+</QCARConfig>

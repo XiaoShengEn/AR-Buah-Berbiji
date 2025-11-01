@@ -1,0 +1,139 @@
+Buah apa yang biasanya berwarna merah, kuning, atau hijau, berbentuk bulat seperti bola tenis, dan memiliki 4-5 biji kecil di dalamnya?
++Apel
++Semangka
++Anggur
++Ceri
++A
+
+#Buah apa yang berbentuk bulat dan besar, dengan kulit keras berwarna hijau bergaris hitam, dan dagingnya bisa berwarna merah atau kuning?
++Stroberi
++Semangka
++Labu
++Alpukat
++B
+
+#Buah apa yang tumbuh dalam tandan, kulitnya halus dan bisa berwarna hijau, merah, ungu, atau hitam, dan memiliki 2-4 biji kecil di dalamnya?
++Anggur
++Ceri
++Stroberi
++Apel
++A
+
+#Buah apa yang kecil dan bulat, berukuran sekitar 1-2 cm, dengan kulit mengkilap berwarna merah terang, merah tua, atau kuning, dan memiliki biji kecil yang keras di dalamnya?
++Ceri
++Stroberi
++Labu
++Apel
++A
+
+#Buah apa yang berbentuk menyerupai hati, berwarna merah cerah dengan bintik-bintik kecil di permukaannya, dan memiliki daging buah yang berair dan manis dengan rasa sedikit asam?
++Anggur
++Stroberi
++Alpukat
++Semangka
++B
+
+#Buah apa yang kulitnya keras dan tebal, berwarna oranye, hijau, atau kuning dengan alur yang dalam, dan memiliki daging buah berwarna oranye cerah serta biji sedang berwarna putih di dalamnya?
++Alpukat
++Semangka
++Labu
++Ceri
++C
+
+#Buah apa yang berbentuk seperti pir, dengan kulit kasar berwarna hijau tua atau cokelat, daging buahnya lembut dan berkrim, serta memiliki biji besar berwarna cokelat di tengahnya?
++Semangka
++Anggur
++Alpukat
++Stroberi
++C
+
+#Buah apa yang dagingnya biasanya berwarna merah dan memiliki banyak biji kecil berwarna hitam di dalamnya?
++Apel
++Ceri
++Anggur
++Semangka
++D
+
+#Buah apa yang dagingnya berwarna hijau terang dengan pola biji-biji kecil berwarna hitam yang tersusun melingkar di tengah?
++Apel
++Kiwi
++Alpukat
++Stroberi
++B
+
+#Buah apa yang memiliki daging buah yang berair dan manis, dengan rasa sedikit asam, dan berwarna merah cerah dengan bintik-bintik kecil di permukaannya?
++Anggur
++Apel
++Ceri
++Stroberi
++D
+
+#Buah manakah yang daging buahnya berwarna hijau muda, bertekstur lembut dan berkrim, serta memiliki satu biji besar di bagian tengahnya?
++Stroberi
++Kiwi
++Alpukat
++Ceri
++C
+
+#Buah apa yang kulitnya berwarna cokelat dan berbulu, dengan daging buah berwarna hijau terang dan rasa manis sedikit asam?
++Apel
++Kiwi
++Anggur
++Semangka
++B
+
+#Buah ini memiliki kulit keras dan beralur dalam, warnanya bisa oranye atau hijau, serta berisi banyak biji sedang berwarna putih. Apakah itu?
++Semangka
++Apel
++Stroberi
++Labu
++D
+
+#Buah apa yang tumbuh dalam satu tangkai panjang dan terdiri dari buah-buah kecil, berair, dan manis dengan warna yang bisa sangat beragam?
++Ceri
++Anggur
++Kiwi
++Labu
++B
+
+#Buah ini berbentuk bulat kecil, warnanya merah menyala atau kuning, dan rasanya manis asam dengan satu biji keras. Apakah buah itu?
++Kiwi
++Semangka
++Ceri
++Apel
++C
+
+#Buah dengan bentuk menyerupai bola kecil berbintik-bintik di permukaannya ini memiliki rasa manis dan sedikit asam. Apakah itu?
++Alpukat
++Stroberi
++Labu
++Anggur
++B
+
+#Buah yang satu ini memiliki kulit luar hijau dengan garis-garis hitam, berukuran besar, dan memiliki banyak biji hitam di dalam daging merahnya. Apakah itu?
++Kiwi
++Semangka
++Apel
++Alpukat
++B
+
+#Buah ini sering berwarna hijau, kuning, atau merah, dan biasanya berukuran seperti bola tenis serta berisi beberapa biji kecil. Apa nama buahnya?
++Anggur
++Ceri
++Labu
++Apel
++D
+
+#Buah berukuran kecil berbentuk oval ini memiliki kulit luar berbulu dan rasa unik yang menyegarkan. Apa itu?
++Stroberi
++Kiwi
++Alpukat
++Semangka
++B
+
+#Buah yang dagingnya berwarna oranye cerah, kulitnya keras, dan sering digunakan dalam olahan kue adalah...?
++Labu
++Ceri
++Apel
++Anggur
++A

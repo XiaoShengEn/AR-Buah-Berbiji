@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="gendang" size="100.000000 76.326530" />
+    <ImageTarget name="sulingbetawi" size="100.000000 100.000000" />
+    <ImageTarget name="gigibalang" size="100.000000 64.000000" />
+    <ImageTarget name="gambang" size="100.000000 66.375000" />
+    <ImageTarget name="bonang" size="100.000000 54.605263" />
+    <ImageTarget name="rumahadat" size="100.000000 66.545456" />
+  </Tracking>
+</QCARConfig>
